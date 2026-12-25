@@ -1,0 +1,32 @@
+# MagicWands Lite. After a change type /wand reload
+
+# May spells hurt players? Regions and other protections are respected either way.
+pvp: true
+
+# Can players craft the wand? Amethyst shard, stick and gold nugget, one below the other.
+crafting: true
+
+# Worlds without magic
+disabled-worlds: []
+
+# Shows the name of the spell above the head of the caster.
+show-incantation: true
+
+# Density of particles from 0.1 to 1. Lower it if weak computers have trouble.
+effect-density: 1.0
+
+# cooldown and duration are in seconds, damage in half hearts, range in blocks
+spells:
+  fulgora:  { enabled: true, cooldown: 2, damage: 5, range: 30, duration: 2 }
+  propello: { enabled: true, cooldown: 6, damage: 2, range: 20 }
+  aegida:   { enabled: true, cooldown: 12, duration: 3 }
+
+# Colors: &a or &#FFD86B. Leave a message empty to turn it off.
+messages:
+  given: "&#FFD86B✦ &7You have a wand. Left-click casts, right-click changes the spell."
+  given-to: "&#FFD86B✦ &7{player} has a wand."
+  not-online: "&#FF5C5C✖ &7{player} is not online."
+  only-player: "Type /wand <player>"
+  reloaded: "&#7CFF7C✔ &7The config is reloaded."
+  no-permission: "&#FF5C5C✖ &7You cannot use magic."
+  disabled-world: "&#FF5C5C✖ &7Magic does not work in this world."

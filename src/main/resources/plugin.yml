@@ -1,0 +1,24 @@
+name: MagicWandsLite
+version: '${project.version}'
+main: magicwandslite.MagicWandsLite
+api-version: '1.20'
+description: One wand and three spells
+softdepend: [MagicWands]
+
+commands:
+  wand:
+    description: Gives the wand or reloads the config
+    usage: /wand [player|reload]
+    aliases: [wandlite]
+    permission: magicwandslite.admin
+
+permissions:
+  magicwandslite.use:
+    description: Casting spells
+    default: true
+  magicwandslite.craft:
+    description: Crafting the wand
+    default: true
+  magicwandslite.admin:
+    description: The /wand command
+    default: op
